@@ -1,0 +1,104 @@
+M=49, K=70, Total generation = 200, Seeds = 5, POP_SIZE = 40 - PROD
+    DE - Satellite only : 0.000000
+    DE - APs only       : 11.600000
+    DE - both           : 58.400000
+
+    BGA - Satellite only: 0.000000
+    BGA - APs only      : 22.000000
+    BGA - both          : 48.000000
+
+    GA - Satellite only : 0.000000
+    GA - APs only       : 15.800000
+    GA - both           : 54.200000
+
+M=49, K=70, Total generation = 200, Seeds = 5, POP_SIZE = 40 - MIN
+    DE - Satellite only : 0.000000
+    DE - APs only       : 16.800000
+    DE - both           : 53.200000
+
+    BGA - Satellite only: 0.000000
+    BGA - APs only      : 24.600000
+    BGA - both          : 45.400000
+
+    GA - Satellite only : 0.000000
+    GA - APs only       : 18.600000
+    GA - both           : 51.400000
+
+M=24, K=40, Total generation = 200, Seeds = 5, POP_SIZE = 40 - SUM
+    DE - Satellite only : 0.000000
+    DE - APs only       : 17.800000
+    DE - both           : 22.200000
+
+    BGA - Satellite only: 0.000000
+    BGA - APs only      : 16.800000
+    BGA - both          : 23.200000
+
+    GA - Satellite only : 2.400000
+    GA - APs only       : 16.200000
+    GA - both           : 21.400000
+
+M=2, K=3, Total generation = 400, Seeds = 2, POP_SIZE = 40 - SUM
+    DE - Satellite only : 3.000000
+    DE - APs only       : 0.000000
+    DE - both           : 0.000000
+
+    BGA - Satellite only: 3.000000
+    BGA - APs only      : 0.000000
+    BGA - both          : 0.000000
+
+    GA - Satellite only : 3.000000
+    GA - APs only       : 0.000000
+    GA - both           : 0.000000
+
+M=2, K=3, Total generation = 400, Seeds = 2, POP_SIZE = 40 - MIN
+    DE - Satellite only : 1.500000
+    DE - APs only       : 0.000000
+    DE - both           : 1.500000
+
+    BGA - Satellite only: 1.500000
+    BGA - APs only      : 0.000000
+    BGA - both          : 1.500000
+
+    GA - Satellite only : 1.500000
+    GA - APs only       : 0.000000
+    GA - both           : 1.500000
+
+M=2, K=3, Total generation = 20, Seeds = 2, POP_SIZE = 40 - MIN
+    DE - Satellite only : 1.500000
+    DE - APs only       : 0.500000
+    DE - both           : 1.000000
+
+    BGA - Satellite only: 1.000000
+    BGA - APs only      : 0.500000
+    BGA - both          : 1.500000
+
+    GA - Satellite only : 1.000000
+    GA - APs only       : 0.500000
+    GA - both           : 1.500000
+
+M=2, K=3, Total generation = 20, Seeds = 2, POP_SIZE = 40 - MIN
+    DE - Satellite only : 2.500000
+    DE - APs only       : 0.000000
+    DE - both           : 0.500000
+
+    BGA - Satellite only: 1.000000
+    BGA - APs only      : 0.000000
+    BGA - both          : 2.000000
+
+    GA - Satellite only : 2.000000
+    GA - APs only       : 0.000000
+    GA - both           : 1.000000
+
+M=2, K=3, Total generation = 20, Seeds = 2, POP_SIZE = 40 - MIN
+    DE - Satellite only : 1.500000
+    DE - APs only       : 0.000000
+    DE - both           : 1.500000
+
+    BGA - Satellite only: 1.000000
+    BGA - APs only      : 0.000000
+    BGA - both          : 2.000000
+
+    GA - Satellite only : 2.000000
+    GA - APs only       : 0.000000
+    GA - both           : 1.000000
+

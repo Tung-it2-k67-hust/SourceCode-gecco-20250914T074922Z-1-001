@@ -1,0 +1,122 @@
+SUM ---------------------------------------------------------------------
+     1
+
+GA running for maximization, generation = 600, n=600 ...
+Generation 1, best objective = 230.5255
+Generation 50, best objective = 282.1689
+Generation 100, best objective = 282.2105
+Generation 150, best objective = 282.2109
+Generation 200, best objective = 282.2109
+Generation 250, best objective = 282.2109
+Generation 300, best objective = 282.2109
+Generation 350, best objective = 282.2109
+Generation 400, best objective = 282.2109
+Generation 450, best objective = 282.2109
+Generation 500, best objective = 282.2109
+Generation 550, best objective = 282.2109
+Generation 600, best objective = 282.2109
+   75.5718
+    7.3679
+    7.6810
+    7.6159
+    7.3052
+    7.4278
+    7.3197
+    4.7911
+    7.6555
+    4.4894
+    7.7229
+    7.4056
+    5.1595
+    7.3602
+    7.5751
+    7.3248
+    7.5481
+    2.1394
+   85.0519
+    7.6981
+
+
+MIN ---------------------------------------------------------------------
+     1
+
+BGA running for maximization, generation = 900, n=700 ...
+Generation 1, best objective = 0.14288
+Generation 50, best objective = 4.5549
+Generation 100, best objective = 4.555
+Generation 150, best objective = 4.7904
+Generation 200, best objective = 4.8564
+Generation 250, best objective = 4.8564
+Generation 300, best objective = 4.8564
+Generation 350, best objective = 4.8564
+Generation 400, best objective = 4.8564
+Generation 450, best objective = 4.8564
+Generation 500, best objective = 4.8564
+Generation 550, best objective = 4.8564
+Generation 600, best objective = 4.8564
+Generation 650, best objective = 4.8564
+Generation 700, best objective = 4.8564
+Generation 750, best objective = 4.8564
+Generation 800, best objective = 4.8564
+Generation 850, best objective = 4.8564
+Generation 900, best objective = 4.8564
+   75.5399
+    6.4047
+    6.7030
+    6.6718
+    6.3675
+    5.6102
+    6.3651
+    4.8564
+    6.0888
+    6.2651
+    6.6788
+    6.4632
+    5.1521
+    6.3933
+    6.4551
+    6.3821
+    6.6007
+    6.5061
+   85.0503
+    6.5783
+
+
+PROD ---------------------------------------------------------------------
+BGA running for maximization, generation = 700, n=600 ...
+Generation 1, best objective = 22835.9629
+Generation 50, best objective = 2.667308773916161e+18
+Generation 100, best objective = 2.713057622159285e+18
+Generation 150, best objective = 2.713303660763188e+18
+Generation 200, best objective = 2.713499874553082e+18
+Generation 250, best objective = 2.713499874553082e+18
+Generation 300, best objective = 2.713499874553082e+18
+Generation 350, best objective = 2.713499874553082e+18
+Generation 400, best objective = 2.713499874553082e+18
+Generation 450, best objective = 2.713499874553082e+18
+Generation 500, best objective = 2.713594258889028e+18
+Generation 550, best objective = 2.713594258889028e+18
+Generation 600, best objective = 2.713594258889028e+18
+Generation 650, best objective = 2.713594258889028e+18
+Generation 700, best objective = 2.713594258889028e+18
+   75.5718
+    7.3678
+    7.6808
+    7.6156
+    7.3052
+    7.4277
+    7.3194
+    4.7911
+    7.6555
+    4.4894
+    7.7228
+    7.4052
+    5.1595
+    7.3601
+    7.5750
+    7.3248
+    7.5481
+    2.1394
+   85.0519
+    7.6980
+

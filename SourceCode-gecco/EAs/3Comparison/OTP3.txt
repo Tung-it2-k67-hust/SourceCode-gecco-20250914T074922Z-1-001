@@ -1,0 +1,12 @@
+SUM ---------------------------------------------------------------------
+     1
+
+{'run_ga' is not found in the current folder or on the MATLAB path, but exists in:
+    C:\Users\pc230\OneDrive\Documents\EAs_0807_FULL\EAs\algos
+
+<a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('cd ''C:\Users\pc230\OneDrive\Documents\EAs_0807_FULL\EAs\algos''')">Change the MATLAB current folder</a> or <a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('addpath ''C:\Users\pc230\OneDrive\Documents\EAs_0807_FULL\EAs\algos''')">add its folder to the MATLAB path</a>.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Demo_3Comparison', 'C:\Users\pc230\OneDrive\Documents\EAs_0807_FULL\EAs\3Comparison\Demo_3Comparison.m', 51)" style="font-weight:bold">Demo_3Comparison</a> (<a href="matlab: opentoline('C:\Users\pc230\OneDrive\Documents\EAs_0807_FULL\EAs\3Comparison\Demo_3Comparison.m',51,0)">line 51</a>)
+     [best_solu, ~, ~] = run_ga(dim, obj_func, MAX_FEs, POP_SIZE, 1);
+} 
+Demo_3Comparison
